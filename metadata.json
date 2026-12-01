@@ -1,0 +1,6 @@
+{
+  "name": "Spirit Desert Camp — Haridwar Tent Resort",
+  "description": "Luxury Swiss canvas tent resort in Haridwar offering attached en-suite bathrooms, private verandas, lantern-lit courtyards, and serene access to the Ganga Ghats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
